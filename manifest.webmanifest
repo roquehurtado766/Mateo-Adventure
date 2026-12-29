@@ -1,0 +1,25 @@
+{
+  "name": "Mateo Adventure",
+  "short_name": "Mateo Adventure",
+  "description": "Videojuego 2D de aventuras en modo horizontal con personaje deslizante, controles A/B/C, canje de monedas por vidas y modo sin conexión.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
